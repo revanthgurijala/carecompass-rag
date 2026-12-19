@@ -1,0 +1,7 @@
+FICTIONAL document for a learning project. Not real medical or hospital policy.
+
+CareCompass Hospital - Medication Reconciliation SOP (SOP-010)
+Purpose: avoid mistakes caused by missing or duplicate medicines.
+At admission the nurse lists every medicine the patient takes: name, dose and how often. Sources are the patient, family and earlier records.
+The pharmacist compares this list with the new doctor orders and flags any difference to the doctor within 24 hours.
+The same check is repeated when the patient moves wards and again at discharge.

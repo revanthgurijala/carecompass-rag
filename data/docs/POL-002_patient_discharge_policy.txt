@@ -1,0 +1,8 @@
+FICTIONAL document for a learning project. Not real medical or hospital policy.
+
+CareCompass Hospital - Patient Discharge Policy (POL-002)
+Purpose: make sure every patient leaves safely and knows what to do next.
+Before discharge the doctor writes a discharge summary. The nurse reviews every medicine with the patient and family.
+Patients with long-term conditions such as diabetes or hypertension get a follow-up appointment within 7 days.
+Written instructions are given in the patient's preferred language. Billing must be cleared or an approved payment plan recorded.
+The hospital aims to complete discharges before 12 noon.
