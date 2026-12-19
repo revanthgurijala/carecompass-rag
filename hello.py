@@ -1,0 +1,1 @@
+print("CareCompass is alive!")
