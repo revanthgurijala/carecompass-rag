@@ -7,3 +7,7 @@
 
 - ADF: adf-carecompass (V2), managed identity with Storage Blob Data Contributor on the lake
 - Pipeline pl_ehr_landing_to_bronze: Copy activity, binary copy landing/ehr -> bronze/ehr, tested idempotent (re-run gives same 6 files)
+
+- Databricks security: access connector (managed identity) -> storage credential -> external locations on bronze/silver/gold/docs. No keys or passwords used.
+
+/subscriptions/5c09b7fd-c397-4e00-b852-8784a00760ff/resourceGroups/rg-carecompass-dev/providers/Microsoft.Databricks/accessConnectors/ac-carecompass
