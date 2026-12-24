@@ -10,4 +10,6 @@
 
 - Databricks security: access connector (managed identity) -> storage credential -> external locations on bronze/silver/gold/docs. No keys or passwords used.
 
+- Databricks: Azure Databricks Premium workspace, serverless compute for notebooks (no cluster to manage)
+
 /subscriptions/5c09b7fd-c397-4e00-b852-8784a00760ff/resourceGroups/rg-carecompass-dev/providers/Microsoft.Databricks/accessConnectors/ac-carecompass
