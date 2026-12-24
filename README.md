@@ -13,3 +13,6 @@
 - Databricks: Azure Databricks Premium workspace, serverless compute for notebooks (no cluster to manage)
 
 /subscriptions/5c09b7fd-c397-4e00-b852-8784a00760ff/resourceGroups/rg-carecompass-dev/providers/Microsoft.Databricks/accessConnectors/ac-carecompass
+
+- Silver: PySpark cleans bronze CSVs into Delta tables (dedupe by key, standardise gender, fill missing city, cast types, quarantine bad lab rows). Re-run safe (overwrite).
+- Quality checks: no orphan encounters or labs, no negative stays, quarantine folder holds 40 rejected lab rows
