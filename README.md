@@ -1,6 +1,7 @@
 # carecompass-rag
 
 ## Build log
+
 - Storage: ADLS Gen2 account (hierarchical namespace ON), LRS, Central India
 - Containers: landing -> bronze -> silver -> gold, plus docs
 - Data: 6 synthetic EHR CSVs in landing/ehr; 5 fictional policy documents in docs/policies
@@ -16,3 +17,7 @@
 
 - Silver: PySpark cleans bronze CSVs into Delta tables (dedupe by key, standardise gender, fill missing city, cast types, quarantine bad lab rows). Re-run safe (overwrite).
 - Quality checks: no orphan encounters or labs, no negative stays, quarantine folder holds 40 rejected lab rows
+
+- Gold: star schema in Delta (dim_patient, dim_provider, dim_date, fact_encounter at one row per visit) plus monthly_department_summary
+- Rule: visits before birth date are quarantined; billing reconciles silver = gold + quarantine
+
